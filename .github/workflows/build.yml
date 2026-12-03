@@ -4,6 +4,9 @@ on:
   push:
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -22,3 +25,10 @@ jobs:
         with:
           name: storage-sense-jar
           path: build/libs/storage-sense-*.jar
+      - name: Publish download
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: latest-build
+          name: Storage Sense (latest build)
+          make_latest: true
+          files: build/libs/storage-sense-1.0.0.jar
