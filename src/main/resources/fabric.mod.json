@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "storagesense",
+  "version": "${version}",
+  "name": "Storage Sense",
+  "description": "Client-side smart storage for any server: remembers every chest you open, searches your whole base from one dashboard (K), highlights the chest that has an item, tracks deposits and withdrawals, labels chests, sorts and merges containers, quick-deposits matching items, refills your hotbar, warns when supplies run low, keeps a collection book and remembers where you died.",
+  "authors": ["Storage Sense Team"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.storagesense.client.StorageSense"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
